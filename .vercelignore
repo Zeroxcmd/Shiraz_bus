@@ -1,0 +1,8 @@
+# اگر کل مخزن tiny-ava را کنار پروژه گذاشتید، بخش‌های بی‌استفاده آپلود نشوند
+tiny-ava*/android-app
+tiny-ava*/models
+tiny-ava*/samples
+tiny-ava*/charts
+tiny-ava*/assets
+tiny-ava*/scripts
+tiny-ava*/.git

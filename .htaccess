@@ -1,0 +1,10 @@
+AddType application/manifest+json .webmanifest
+<IfModule mod_headers.c>
+<Files "sw.js">
+Header set Cache-Control "no-cache"
+Header set Service-Worker-Allowed "/"
+</Files>
+<FilesMatch "\.(png)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+</IfModule>
